@@ -42,7 +42,7 @@ export const AboutSubpage: React.FC<AboutSubpageProps> = ({ onBack }) => {
           icon="github"
           title="GitHub Repository"
           description="Source code, issues, and contributions"
-          onClick={() => window.open('https://github.com/swastik-chavan/Paprivo-web', '_blank', 'noopener,noreferrer')}
+          onClick={() => window.open('https://github.com/swastik-chavan/paprivo-website', '_blank', 'noopener,noreferrer')}
         />
         <ToolRow
           icon="telegram"

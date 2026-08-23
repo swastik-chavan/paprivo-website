@@ -16,8 +16,8 @@ By participating in this project, you agree to abide by our [Code of Conduct](CO
 
 ### 1. Fork & Clone
 ```bash
-git clone https://github.com/your-username/Paprivo-web.git
-cd Paprivo-web
+git clone https://github.com/your-username/paprivo-website.git
+cd paprivo-website
 ```
 
 ### 2. Install Dependencies

@@ -61,8 +61,8 @@ All PDF manipulation, image conversions, text rendering, and document scanning r
 ### Setup & Run
 ```bash
 # Clone the repository
-git clone https://github.com/swastik-chavan/Paprivo-web.git
-cd Paprivo-web
+git clone https://github.com/swastik-chavan/paprivo-website.git
+cd paprivo-website
 
 # Install dependencies
 npm install
@@ -135,6 +135,6 @@ This project is open source and licensed under the [MIT License](LICENSE).
 
 ## Community & Links
 
-- **Repository**: [https://github.com/swastik-chavan/Paprivo-web](https://github.com/swastik-chavan/Paprivo-web)
+- **Repository**: [https://github.com/swastik-chavan/paprivo-website](https://github.com/swastik-chavan/paprivo-website)
 - **Telegram Channel**: [https://t.me/abhiiarchieve](https://t.me/abhiiarchieve)
 - **Authors**: Developed by Swastik and Abhii

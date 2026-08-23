@@ -15,7 +15,7 @@ We take the security and privacy of Paprivo Web seriously. Because all document 
 If you discover a security vulnerability in Paprivo Web:
 
 1. **Do not disclose the issue publicly** in a public issue or forum.
-2. Please submit a private vulnerability report via [GitHub Security Advisories](https://github.com/swastik-chavan/Paprivo-web/security/advisories/new).
+2. Please submit a private vulnerability report via [GitHub Security Advisories](https://github.com/swastik-chavan/paprivo-website/security/advisories/new).
 3. Include a detailed description of the vulnerability, reproduction steps, and potential impact.
 
 We will review and acknowledge receipt of your report, investigate the issue, and provide patches as quickly as possible.
